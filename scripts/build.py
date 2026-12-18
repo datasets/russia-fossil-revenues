@@ -33,11 +33,12 @@ for d, v in daily.items():
         monthly[d[:7]][k] += x
 with open(os.path.join(D, "monthly-by-fuel.csv"), "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
-    w.writerow(["month", "oil_eur_bn", "gas_eur_bn", "coal_eur_bn", "total_eur_bn", "complete_month"])
+    w.writerow(["month", "oil_eur_bn", "gas_eur_bn", "coal_eur_bn", "total_eur_bn"])
     for m in sorted(monthly):
+        if m >= last[:7]:  # complete months only; the current month is in the daily file
+            continue
         v = monthly[m]
-        complete = m < last[:7]
-        w.writerow([f"{m}-01"] + [f"{v.get(k, 0) / 1e9:.2f}" for k in ("oil", "gas", "coal")] + [f"{sum(v.values()) / 1e9:.2f}", "true" if complete else "false"])
+        w.writerow([f"{m}-01"] + [f"{v.get(k, 0) / 1e9:.2f}" for k in ("oil", "gas", "coal")] + [f"{sum(v.values()) / 1e9:.2f}"])
 
 annual = defaultdict(lambda: defaultdict(float))
 for r in dest:

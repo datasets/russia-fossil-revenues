@@ -2,22 +2,22 @@ How much money does Russia still earn from selling oil, gas and coal abroad? Thi
 
 ## What stands out
 
-- **Revenue roughly halved after 2022.** CREA estimates Russia earned about €376 billion from fossil fuel exports in 2022 and €191 billion in 2025.
-- **It climbed back in 2026.** By mid-December 2026 revenue had reached €210 billion, already more than in all of 2025. Monthly revenue rose from €12 billion in February 2026 to €22 billion in June, the most since January 2023, and was €21 billion in November.
-- **The buyers changed.** The EU paid an estimated €184 billion in 2022 and €16 billion in 2025. China is now the largest buyer (€81 billion in 2026 to mid-December), followed by India (€46 billion).
+- **Revenue roughly halved after 2022.** CREA estimates Russia earned about €376 billion from fossil fuel exports in 2022, a year whose first two months came before the invasion and before the price spike, and €191 billion in 2025.
+- **It climbed back in 2026.** By 17 December 2026 revenue had reached €210 billion, already more than in all of 2025. Monthly revenue rose from €12 billion in February 2026 to €22 billion in June, the most since January 2023, and was €21 billion in November.
+- **The buyers changed.** The EU paid an estimated €184 billion in 2022 and €16 billion in 2025. China is now the largest buyer (€81 billion in 2026 to 17 December), followed by India (€46 billion).
 - **Oil is most of it.** Crude oil and oil products brought in €146 billion of the €210 billion in 2026; gas €45 billion and coal €19 billion.
 
 ## Data
 
-- `data/monthly-by-fuel.csv`: estimated revenue each month from oil, gas and coal, in billion euros.
+- `data/monthly-by-fuel.csv`: estimated revenue each complete month from oil, gas and coal, in billion euros.
 - `data/annual-by-destination.csv`: estimated revenue each year by destination (China, EU, India, South Korea, Türkiye, United Kingdom, United States and others), in billion euros.
 - `data/daily-by-fuel.csv`: the daily estimates behind the monthly figures, in euros.
 
-The current month and year are incomplete.
+The current year is incomplete, and the latest days and weeks are provisional.
 
 ## Method and caveats
 
-These are CREA's estimates, not official figures: Russia stopped publishing detailed export statistics after 2022. CREA tracks shipments by tanker and bulk carrier, pipeline flows and LNG cargoes, and values them at estimated market prices for each grade and route, including the discount on Russian crude. They are revised as data and methods improve (this copy uses CREA's model version v2 and its default, actual-price scenario), so figures differ slightly from those in CREA's past reports. Revenue by destination is where the fuel goes, which for re-exports may not be where it is finally used. Revenue is export earnings, not the taxes the Russian state collects from them.
+These are CREA's estimates, not official figures: since April 2022 Russia has not published detailed export statistics by product and country. CREA tracks shipments by tanker and bulk carrier, pipeline flows and LNG cargoes, and values them at estimated market prices for each grade and route, including the discount on Russian crude. Recent weeks are partly extrapolated, since some sources (Eurostat, customs and pipeline data) arrive late, and will be revised. CREA also revises past estimates as methods improve: this copy uses its model version v2 and its default "USD60/bbl (actual)" scenario, which values oil carried by price-cap-country tankers at the $60 cap (the lower EU and UK caps are not yet modelled). After a change to its Urals crude pricing in May 2026, the figures run 5-10% below those in CREA's earlier reports (€184 billion against €193 billion for the year to February 2026). LPG and oil shipped through the CPC terminal (counted as Kazakh) are not included. Revenue by destination is where the fuel goes, which for re-exports may not be where it is finally used. Revenue is export earnings, not the taxes the Russian state collects from them.
 
 ## Source and licence
 

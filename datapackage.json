@@ -1,7 +1,7 @@
 {
   "name": "russia-fossil-revenues",
   "title": "Russia's Fossil Fuel Export Revenues Since 2022 (CREA Estimates)",
-  "description": "Russia's fossil fuel export revenue roughly halved from €376 billion in 2022 to €191 billion in 2025, by CREA's estimate, but climbed back in 2026: €210 billion by mid-December, with June the best month since January 2023. Daily estimated export revenue from oil, gas and coal since January 2022, with monthly totals and yearly revenue by destination, from the Centre for Research on Energy and Clean Air's Russia Fossil Tracker. Updated weekly.",
+  "description": "Russia's fossil fuel export revenue roughly halved from €376 billion in 2022 to €191 billion in 2025, by CREA's estimate, but climbed back in 2026: €210 billion by 17 December, with June the best month since January 2023. Daily estimated export revenue from oil, gas and coal since January 2022, with monthly totals and yearly revenue by destination, from the Centre for Research on Energy and Clean Air's Russia Fossil Tracker. Updated weekly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "other-at",
-      "title": "CREA: its data tools \"are all free for you to use and share\"; no formal licence. Credit: Centre for Research on Energy and Clean Air (CREA), Russia Fossil Tracker.",
+      "title": "CREA: its data tools \"are all free for you to use and share\"; no formal licence. Credit: Centre for Research on Energy and Clean Air (CREA), Russia Fossil Tracker, https://www.russiafossiltracker.com (model version v2).",
       "path": "https://energyandcleanair.org/data-products/"
     }
   ],
@@ -55,7 +55,7 @@
     {
       "name": "monthly-by-fuel",
       "path": "data/monthly-by-fuel.csv",
-      "title": "Estimated Russian fossil fuel export revenue by month and fuel",
+      "title": "Estimated Russian fossil fuel export revenue by complete month and fuel",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -85,11 +85,6 @@
             "name": "total_eur_bn",
             "type": "number",
             "description": "All three, billion euros."
-          },
-          {
-            "name": "complete_month",
-            "type": "boolean",
-            "description": "False for the current month."
           }
         ],
         "primaryKey": [
@@ -145,7 +140,7 @@
           {
             "name": "date",
             "type": "date",
-            "description": "Day."
+            "description": "Day (the latest days are provisional)."
           },
           {
             "name": "oil_eur",
@@ -178,7 +173,7 @@
     {
       "name": "monthly-revenue",
       "title": "Russia's fossil fuel export revenue halved after 2022, then climbed back in 2026",
-      "description": "Estimated export revenue from Russian oil, gas and coal, billion euros a month, January 2022 to date (the current month is incomplete). CREA estimates.",
+      "description": "Estimated export revenue from Russian oil, gas and coal, billion euros a month, January 2022 to the last complete month. CREA estimates.",
       "resourceName": "monthly-by-fuel",
       "specType": "plot",
       "spec": {
