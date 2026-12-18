@@ -1,0 +1,214 @@
+{
+  "name": "russia-fossil-revenues",
+  "title": "Russia's Fossil Fuel Export Revenues Since 2022 (CREA Estimates)",
+  "description": "Russia's fossil fuel export revenue roughly halved from €376 billion in 2022 to €191 billion in 2025, by CREA's estimate, but climbed back in 2026: €210 billion by mid-December, with June the best month since January 2023. Daily estimated export revenue from oil, gas and coal since January 2022, with monthly totals and yearly revenue by destination, from the Centre for Research on Energy and Clean Air's Russia Fossil Tracker. Updated weekly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "Russia fossil fuel revenue",
+    "Russia oil export revenue",
+    "Russia gas exports",
+    "CREA Russia Fossil Tracker",
+    "who buys Russian oil",
+    "EU imports of Russian fossil fuels",
+    "Russia sanctions oil price cap",
+    "China India Russian oil",
+    "Russia coal exports",
+    "financing Putin's war"
+  ],
+  "licenses": [
+    {
+      "name": "other-at",
+      "title": "CREA: its data tools \"are all free for you to use and share\"; no formal licence. Credit: Centre for Research on Energy and Clean Air (CREA), Russia Fossil Tracker.",
+      "path": "https://energyandcleanair.org/data-products/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Centre for Research on Energy and Clean Air (CREA), Russia Fossil Tracker API (counter endpoint, default pricing scenario)",
+      "path": "https://api.russiafossiltracker.com/v0/counter"
+    },
+    {
+      "title": "CREA, Russia Fossil Tracker methodology",
+      "path": "https://www.russiafossiltracker.com/methodology"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "daily-by-fuel": {
+          "key": "date",
+          "dateField": "date",
+          "minRows": 1800
+        },
+        "monthly-by-fuel": {
+          "key": "month",
+          "dateField": "month"
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "monthly-by-fuel",
+      "path": "data/monthly-by-fuel.csv",
+      "title": "Estimated Russian fossil fuel export revenue by month and fuel",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "Month (first day)."
+          },
+          {
+            "name": "oil_eur_bn",
+            "type": "number",
+            "description": "Crude oil and oil products, billion euros."
+          },
+          {
+            "name": "gas_eur_bn",
+            "type": "number",
+            "description": "Pipeline gas and LNG, billion euros."
+          },
+          {
+            "name": "coal_eur_bn",
+            "type": "number",
+            "description": "Coal, billion euros."
+          },
+          {
+            "name": "total_eur_bn",
+            "type": "number",
+            "description": "All three, billion euros."
+          },
+          {
+            "name": "complete_month",
+            "type": "boolean",
+            "description": "False for the current month."
+          }
+        ],
+        "primaryKey": [
+          "month"
+        ]
+      }
+    },
+    {
+      "name": "annual-by-destination",
+      "path": "data/annual-by-destination.csv",
+      "title": "Estimated Russian fossil fuel export revenue by year and destination",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "destination",
+            "type": "string",
+            "description": "Destination as CREA groups it: China, EU, India, South Korea, Türkiye, United Kingdom, United States or Others."
+          },
+          {
+            "name": "revenue_eur_bn",
+            "type": "number",
+            "description": "Estimated revenue from fossil fuel exports to that destination, billion euros."
+          },
+          {
+            "name": "complete_year",
+            "type": "boolean",
+            "description": "False for the current year."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "destination"
+        ]
+      }
+    },
+    {
+      "name": "daily-by-fuel",
+      "path": "data/daily-by-fuel.csv",
+      "title": "Estimated Russian fossil fuel export revenue by day and fuel",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Day."
+          },
+          {
+            "name": "oil_eur",
+            "type": "integer",
+            "description": "Oil, euros."
+          },
+          {
+            "name": "gas_eur",
+            "type": "integer",
+            "description": "Gas, euros."
+          },
+          {
+            "name": "coal_eur",
+            "type": "integer",
+            "description": "Coal, euros."
+          },
+          {
+            "name": "total_eur",
+            "type": "integer",
+            "description": "All three, euros."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "monthly-revenue",
+      "title": "Russia's fossil fuel export revenue halved after 2022, then climbed back in 2026",
+      "description": "Estimated export revenue from Russian oil, gas and coal, billion euros a month, January 2022 to date (the current month is incomplete). CREA estimates.",
+      "resourceName": "monthly-by-fuel",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 48,
+        "dateFields": [
+          "month"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            40
+          ],
+          "label": "Export revenue (€ billion a month)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "month",
+            "y": "total_eur_bn",
+            "stroke": "#111827",
+            "sort": "month",
+            "tip": true
+          }
+        ]
+      }
+    }
+  ]
+}

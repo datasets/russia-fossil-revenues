@@ -1,0 +1,41 @@
+year,destination,revenue_eur_bn,complete_year
+2022,China,75.18,true
+2022,EU,183.66,true
+2022,India,26.31,true
+2022,Others,40.95,true
+2022,South Korea,11.12,true
+2022,Türkiye,31.87,true
+2022,United Kingdom,2.81,true
+2022,United States,3.71,true
+2023,China,78.41,true
+2023,EU,31.05,true
+2023,India,44.10,true
+2023,Others,52.68,true
+2023,South Korea,5.42,true
+2023,Türkiye,31.76,true
+2023,United Kingdom,0.00,true
+2023,United States,0.13,true
+2024,China,77.87,true
+2024,EU,23.73,true
+2024,India,46.19,true
+2024,Others,48.32,true
+2024,South Korea,4.40,true
+2024,Türkiye,33.50,true
+2024,United Kingdom,0.00,true
+2024,United States,0.00,true
+2025,China,63.68,true
+2025,EU,16.21,true
+2025,India,39.34,true
+2025,Others,40.70,true
+2025,South Korea,3.91,true
+2025,Türkiye,27.29,true
+2025,United Kingdom,0.00,true
+2025,United States,0.00,true
+2026,China,80.85,false
+2026,EU,20.31,false
+2026,India,45.90,false
+2026,Others,39.16,false
+2026,South Korea,4.32,false
+2026,Türkiye,19.76,false
+2026,United Kingdom,0.00,false
+2026,United States,0.00,false
