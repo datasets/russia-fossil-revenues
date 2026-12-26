@@ -3,9 +3,9 @@ How much money does Russia still earn from selling oil, gas and coal abroad? Thi
 ## What stands out
 
 - **Revenue roughly halved after 2022.** CREA estimates Russia earned about €376 billion from fossil fuel exports in 2022, a year whose first two months came before the invasion and before the price spike, and €191 billion in 2025.
-- **It climbed back in 2026.** By 17 December 2026 revenue had reached €210 billion, already more than in all of 2025. Monthly revenue rose from €12 billion in February 2026 to €22 billion in June, the most since January 2023, and was €21 billion in November.
-- **The buyers changed.** The EU paid an estimated €184 billion in 2022 and €16 billion in 2025. China is now the largest buyer (€81 billion in 2026 to 17 December), followed by India (€46 billion).
-- **Oil is most of it.** Crude oil and oil products brought in €146 billion of the €210 billion in 2026; gas €45 billion and coal €19 billion.
+- **It climbed back in 2026.** By mid-December 2026 revenue had already passed €200 billion, more than in all of 2025. Monthly revenue rose from €12 billion in February 2026 to €22 billion in June, the most since January 2023, and was between €20 billion and €22 billion in both October and November.
+- **The buyers changed.** The EU paid an estimated €184 billion in 2022 and €16 billion in 2025. China is now the largest buyer (over €80 billion in 2026 by mid-December), followed by India (over €45 billion).
+- **Oil is most of it.** Crude oil and oil products bring in about 70% of the 2026 revenue, gas about 20% and coal about 10%.
 
 ## Data
 

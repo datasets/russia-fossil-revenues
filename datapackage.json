@@ -1,7 +1,7 @@
 {
   "name": "russia-fossil-revenues",
   "title": "Russia's Fossil Fuel Export Revenues Since 2022 (CREA Estimates)",
-  "description": "Russia's fossil fuel export revenue roughly halved from €376 billion in 2022 to €191 billion in 2025, by CREA's estimate, but climbed back in 2026: €210 billion by 17 December, with June the best month since January 2023. Daily estimated export revenue from oil, gas and coal since January 2022, with monthly totals and yearly revenue by destination, from the Centre for Research on Energy and Clean Air's Russia Fossil Tracker. Updated weekly.",
+  "description": "Russia's fossil fuel export revenue roughly halved from €376 billion in 2022 to €191 billion in 2025, by CREA's estimate, but climbed back in 2026: more than €200 billion by mid-December, with June the best month since January 2023. Daily estimated export revenue from oil, gas and coal since January 2022, with monthly totals and yearly revenue by destination, from the Centre for Research on Energy and Clean Air's Russia Fossil Tracker. Updated weekly.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
