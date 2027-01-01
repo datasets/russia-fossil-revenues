@@ -7,6 +7,10 @@ How much money does Russia still earn from selling oil, gas and coal abroad? Thi
 - **The buyers changed.** The EU paid an estimated €184 billion in 2022 and €16 billion in 2025. China is now the largest buyer (over €80 billion in 2026 by mid-December), followed by India (over €45 billion).
 - **Oil is most of it.** Crude oil and oil products bring in about 70% of the 2026 revenue, gas about 20% and coal about 10%.
 
+## Stories from this data
+
+- [Who still buys Russia's oil and gas?](https://datahub.io/blog/who-buys-russian-oil): Europe paid Russia €184 billion for fuel in 2022, the year Russia invaded Ukraine, then mostly stopped. Nobody made up the difference. So why did Russia's income go up again in 2026?
+
 ## Data
 
 - `data/monthly-by-fuel.csv`: estimated revenue each complete month from oil, gas and coal, in billion euros.
